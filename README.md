@@ -40,4 +40,4 @@ Every rule file has the same parts:
 ## Contact
 
 - GitHub: [luisramirez-sec](https://github.com/luisramirez-sec)
-- LinkedIn: _add link_
+- LinkedIn: www.linkedin.com/in/luis-ramirez-696336180
