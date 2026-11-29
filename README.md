@@ -1,8 +1,10 @@
 # Email Detection Rules
 
-Practice detection rules for phishing, business email compromise, and other email-based attacks. Each rule is written in plain logic first, then tested against made-up emails, then documented with what went wrong and what could still slip through.
+I spent several years in anti-money-laundering and financial crime compliance, which taught me how fraudsters think and how they move.
 
-This is a learning portfolio by **Luis Ramirez**, an email security analyst with a background in anti-money-laundering and financial crime compliance. The money-movement side of email fraud (payroll diversion, vendor banking changes, gift card scams) is where those two backgrounds overlap.
+As I grow in my career, writing detection rules is the skill I most want to master. My goal is to move into detection engineering, and this repo is where I practice. It covers the full range of email threats: impersonation, business email compromise, password phishing, lookalike domains, malicious attachments, and new attack types as they show up.
+
+I write each rule in plain logic first, then test it against made-up emails, then document what went wrong and what could still slip through. Every rule here was a chance to get something wrong and learn why.
 
 ## What's in here
 
